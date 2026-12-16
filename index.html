@@ -2,60 +2,38 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Aabir Goon — Author & Fiction Writer</title>
-
-  <meta
-    name="description"
-    content="Official website of Aabir Goon, a Bengali and English fiction writer exploring psychological fiction, horror, mystery, fantasy and thriller stories."
-  >
-
+  <title>Aabir Goon (Manush) — Author & Fiction Writer</title>
+  <meta name="description" content="Official website of Aabir Goon, also known as Manush — a Bengali and English fiction writer exploring psychological horror, mystery, thriller, fantasy and the unsettling sides of human experience.">
   <meta name="author" content="Aabir Goon">
-
-  <meta
-    name="keywords"
-    content="Aabir Goon, Bengali writer, English fiction writer, Indian author, psychological fiction, horror writer, mystery writer, fantasy writer, thriller writer"
-  >
-
+  <meta name="keywords" content="Aabir Goon, Manush, Bengali writer, English fiction writer, Indian author, psychological horror, horror writer, mystery writer, fantasy writer, thriller writer">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0b0b0b">
-
+  <meta name="theme-color" content="#0b0b0c">
   <link rel="canonical" href="https://aabirgoon.github.io/">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Aabir Goon — Author & Fiction Writer">
-  <meta
-    property="og:description"
-    content="Official website of Aabir Goon, a Bengali and English fiction writer exploring psychological fiction, horror, mystery, fantasy and thriller stories."
-  >
+  <meta property="og:title" content="Aabir Goon (Manush) — Author & Fiction Writer">
+  <meta property="og:description" content="The official website of Aabir Goon, also known as Manush. Fiction from the psychological, mysterious and unsettling sides of being human.">
   <meta property="og:url" content="https://aabirgoon.github.io/">
   <meta property="og:site_name" content="Aabir Goon">
   <meta property="og:image" content="https://aabirgoon.github.io/aabir-goon.jpg">
-  <meta property="og:image:alt" content="Aabir Goon — Author and Fiction Writer">
-
-  <!-- Twitter -->
+  <meta property="og:image:alt" content="Portrait of author Aabir Goon">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Aabir Goon — Author & Fiction Writer">
-  <meta
-    name="twitter:description"
-    content="Official website of Aabir Goon, a Bengali and English fiction writer exploring psychological fiction, horror, mystery, fantasy and thriller stories."
-  >
+  <meta name="twitter:title" content="Aabir Goon (Manush) — Author & Fiction Writer">
+  <meta name="twitter:description" content="Fiction from the psychological, mysterious and unsettling sides of being human.">
   <meta name="twitter:image" content="https://aabirgoon.github.io/aabir-goon.jpg">
 
-  <!-- Person Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "@id": "https://aabirgoon.github.io/#aabir-goon",
     "name": "Aabir Goon",
+    "alternateName": "Manush",
     "url": "https://aabirgoon.github.io/",
     "image": "https://aabirgoon.github.io/aabir-goon.jpg",
     "jobTitle": "Author and Fiction Writer",
-    "description": "A Bengali and English fiction writer from Alipurduar, West Bengal, India, exploring psychological fiction, horror, mystery, fantasy and thriller stories.",
+    "description": "A Bengali and English fiction writer exploring psychological horror, mystery, thriller, fantasy and unconventional storytelling.",
     "email": "techaabir@gmail.com",
     "homeLocation": {
       "@type": "Place",
@@ -68,1315 +46,446 @@
   }
   </script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
   <style>
-
-    /* =========================
-       RESET
-    ========================= */
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    :root {
+      --bg: #0b0b0c;
+      --panel: #111112;
+      --panel-soft: #151415;
+      --text: #eeeae4;
+      --muted: #a09a92;
+      --dim: #716b65;
+      --line: #292625;
+      --accent: #a84c43;
+      --accent-soft: #d08b7f;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --width: 1160px;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
     body {
-      background: #0b0b0b;
-      color: #e9e5de;
-      font-family:
-        Inter,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        sans-serif;
-      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.7;
       overflow-x: hidden;
     }
-
-    img {
-      max-width: 100%;
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      opacity: .13;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
     }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    ::selection {
-      background: #e9e5de;
-      color: #0b0b0b;
-    }
-
-
-    /* =========================
-       GLOBAL
-    ========================= */
-
-    .site {
-      width: 100%;
-    }
-
-    .container {
-      width: min(1180px, calc(100% - 48px));
-      margin: 0 auto;
-    }
-
-    .eyebrow {
-      color: #9d9890;
-      font-size: 11px;
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    ::selection { background: var(--accent); color: white; }
+    .container { width: min(var(--width), calc(100% - 56px)); margin: 0 auto; }
+    .eyebrow, .section-kicker {
+      color: var(--accent-soft);
+      font-size: 10px;
+      font-weight: 700;
       letter-spacing: 2.8px;
       text-transform: uppercase;
-      font-weight: 600;
     }
+    .section-kicker { color: var(--dim); margin-bottom: 23px; }
+    .serif { font-family: var(--serif); font-weight: 400; }
 
-    .section-number {
-      color: #66615b;
-      font-size: 11px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 22px;
+    /* Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 11, 12, .88);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(16px);
     }
-
-
-    /* =========================
-       HEADER
-    ========================= */
-
-    header {
-      width: 100%;
-      border-bottom: 1px solid #242321;
-      position: relative;
-      z-index: 20;
-    }
-
     .nav {
-      min-height: 76px;
+      min-height: 78px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 30px;
     }
-
-    .logo {
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: 2.4px;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 30px;
-    }
-
+    .brand { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand strong { font-size: 13px; letter-spacing: 2.4px; text-transform: uppercase; }
+    .brand span { color: var(--dim); font-size: 9px; letter-spacing: 2px; text-transform: uppercase; margin-top: 6px; }
+    .nav-links { display: flex; align-items: center; gap: 29px; }
     .nav-links a {
-      color: #8e8982;
-      font-size: 12px;
-      letter-spacing: 1.2px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       transition: color .2s ease;
     }
+    .nav-links a:hover { color: var(--accent-soft); }
+    .nav-contact { border: 1px solid #51403d; padding: 10px 15px; color: var(--text) !important; }
 
-    .nav-links a:hover {
-      color: #f2eee8;
-    }
-
-
-    /* =========================
-       HERO
-    ========================= */
-
+    /* Hero */
     .hero {
-      min-height: 720px;
+      min-height: 690px;
       display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 80px;
+      grid-template-columns: 1.08fr .82fr;
       align-items: center;
-      padding: 85px 0 105px;
+      gap: 90px;
+      padding-top: 86px;
+      padding-bottom: 100px;
     }
-
-    .hero-copy {
-      max-width: 720px;
-    }
-
+    .hero-copy { max-width: 690px; }
+    .hero-kicker { display: flex; align-items: center; gap: 13px; }
+    .hero-kicker::before { content: ""; width: 34px; height: 1px; background: var(--accent); }
     .hero h1 {
-      margin-top: 20px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(65px, 9vw, 125px);
-      line-height: .88;
-      letter-spacing: -6px;
-      font-weight: 400;
-      color: #f0ece5;
-    }
-
-    .hero-subtitle {
-      max-width: 610px;
-      margin-top: 38px;
-      color: #aaa49d;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(22px, 2.5vw, 32px);
-      line-height: 1.35;
-    }
-
-    .hero-intro {
-      max-width: 590px;
       margin-top: 26px;
-      color: #77736d;
-      font-size: 14px;
-      line-height: 1.9;
+      font-family: var(--serif);
+      font-size: clamp(76px, 10vw, 137px);
+      font-weight: 400;
+      letter-spacing: -7px;
+      line-height: .87;
     }
-
-    .hero-actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 35px;
+    .hero h1 span { color: var(--accent-soft); font-style: italic; }
+    .pen-name { margin-top: 23px; color: var(--muted); font-family: var(--serif); font-size: 22px; font-style: italic; }
+    .hero-subtitle {
+      max-width: 570px;
+      margin-top: 31px;
+      color: #d1cbc3;
+      font-family: var(--serif);
+      font-size: clamp(22px, 2.5vw, 31px);
+      line-height: 1.45;
     }
-
+    .hero-intro { max-width: 530px; margin-top: 20px; color: var(--dim); font-size: 13px; line-height: 2; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
     .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 47px;
-      padding: 0 23px;
-      border: 1px solid #393733;
-      color: #ddd8d1;
-      font-size: 11px;
+      min-height: 48px;
+      padding: 0 21px;
+      border: 1px solid #49413e;
+      color: var(--text);
+      font-size: 10px;
+      font-weight: 600;
       letter-spacing: 1.5px;
       text-transform: uppercase;
-      transition:
-        background .2s ease,
-        color .2s ease,
-        border-color .2s ease;
+      transition: .25s ease;
     }
+    .button:hover { border-color: var(--accent-soft); background: var(--accent); color: white; transform: translateY(-2px); }
+    .button.primary { border-color: var(--accent); background: var(--accent); color: white; }
+    .button.primary:hover { background: transparent; color: var(--accent-soft); }
+    .hero-quote { margin-top: 43px; padding-left: 17px; border-left: 2px solid var(--accent); color: #9d827c; font-family: var(--serif); font-size: 15px; font-style: italic; }
+    .hero-quote strong { display: block; margin-top: 5px; color: var(--dim); font-family: var(--sans); font-size: 9px; font-style: normal; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; }
+    .portrait-wrap { position: relative; max-width: 420px; justify-self: end; width: 100%; }
+    .portrait-wrap::before { content: ""; position: absolute; inset: 19px -19px -19px 19px; border: 1px solid #65413c; z-index: -1; }
+    .portrait-frame { padding: 9px; background: #171516; border: 1px solid #302a29; }
+    .portrait-frame img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; filter: saturate(.78) contrast(1.04); }
+    .portrait-caption { display: flex; justify-content: space-between; gap: 15px; padding: 13px 4px 3px; color: var(--dim); font-size: 9px; letter-spacing: 1.7px; text-transform: uppercase; }
+    .portrait-caption span:last-child { color: var(--accent-soft); }
 
-    .button:hover {
-      background: #eee9e1;
-      color: #0b0b0b;
-      border-color: #eee9e1;
-    }
+    .divider { height: 1px; background: var(--line); }
 
-    .button.primary {
-      background: #eee9e1;
-      color: #0b0b0b;
-      border-color: #eee9e1;
-    }
-
-    .button.primary:hover {
-      background: transparent;
-      color: #eee9e1;
-    }
-
-
-    /* =========================
-       HERO IMAGE
-    ========================= */
-
-    .hero-photo {
-      width: 100%;
-      display: flex;
-      justify-content: flex-end;
-    }
-
-    .hero-photo-frame {
-      width: min(430px, 100%);
-      border: 1px solid #302e2b;
-      padding: 9px;
-      background: #10100f;
-    }
-
-    .hero-photo img {
-      width: 100%;
-      height: auto;
-      display: block;
-      object-fit: contain;
-      filter: saturate(.82);
-    }
-
-    .photo-caption {
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-      padding: 13px 3px 3px;
-      color: #5e5a55;
-      font-size: 9px;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-
-    /* =========================
-       DIVIDER
-    ========================= */
-
-    .rule {
-      width: 100%;
-      height: 1px;
-      background: #242321;
-    }
-
-
-    /* =========================
-       ABOUT
-    ========================= */
-
-    .about {
-      padding: 120px 0;
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: .65fr 1.35fr;
-      gap: 100px;
-    }
-
-    .about-label {
-      position: sticky;
-      top: 100px;
-      align-self: start;
-    }
-
-    .about-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(40px, 5vw, 66px);
-      line-height: 1.02;
-      font-weight: 400;
-      letter-spacing: -2px;
-      max-width: 580px;
-    }
-
-    .about-copy {
-      max-width: 680px;
-    }
-
-    .about-copy p {
-      color: #96918a;
-      font-size: 16px;
-      line-height: 1.95;
-      margin-bottom: 23px;
-    }
-
-    .about-copy p:first-child {
-      color: #c6c0b8;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 24px;
-      line-height: 1.55;
-    }
-
-    .location-line {
-      margin-top: 40px;
-      padding-top: 22px;
-      border-top: 1px solid #292724;
-      color: #68635d;
-      font-size: 10px;
-      letter-spacing: 1.7px;
-      text-transform: uppercase;
-    }
-
-
-    /* =========================
-       BOOKS
-    ========================= */
-
-    .books {
-      padding: 120px 0;
-      background: #10100f;
-      border-top: 1px solid #242321;
-      border-bottom: 1px solid #242321;
-    }
-
-    .books-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 30px;
-      margin-bottom: 60px;
-    }
-
-    .books-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(45px, 6vw, 76px);
-      line-height: .95;
-      font-weight: 400;
-      letter-spacing: -3px;
-    }
-
-    .books-note {
-      max-width: 330px;
-      color: #69645e;
-      font-size: 12px;
-      line-height: 1.7;
-    }
-
-    .book-list {
-      border-top: 1px solid #302e2b;
-    }
-
-    .book {
-      display: grid;
-      grid-template-columns: 80px 1fr auto;
-      gap: 30px;
-      align-items: center;
-      min-height: 128px;
-      border-bottom: 1px solid #302e2b;
-      transition: padding .2s ease;
-    }
-
-    .book:hover {
-      padding-left: 10px;
-      padding-right: 10px;
-    }
-
-    .book-number {
-      color: #5e5953;
-      font-size: 11px;
-      letter-spacing: 2px;
-    }
-
-    .book-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(22px, 3vw, 31px);
-      line-height: 1.15;
-      font-weight: 400;
-      color: #e7e1d9;
-    }
-
-    .book-meta {
-      margin-top: 8px;
-      color: #68635d;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    .book-link {
-      color: #a39d95;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .book-link:hover {
-      color: #f0ebe3;
-    }
-
-    .unavailable {
-      color: #514d48;
-      font-size: 10px;
-      letter-spacing: 1.2px;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-
-    /* =========================
-       STORIES
-    ========================= */
-
-    .stories {
-      padding: 125px 0;
-    }
-
-    .stories-grid {
-      display: grid;
-      grid-template-columns: .65fr 1.35fr;
-      gap: 100px;
-    }
-
-    .stories-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(43px, 5.5vw, 70px);
-      line-height: 1;
+    /* About */
+    .about { padding: 125px 0; }
+    .about-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 100px; }
+    .about-heading h2, .stories-heading h2 {
+      max-width: 470px;
+      font-family: var(--serif);
+      font-size: clamp(43px, 5.3vw, 70px);
       font-weight: 400;
       letter-spacing: -2.5px;
+      line-height: 1.04;
     }
+    .about-heading h2 em { color: var(--accent-soft); font-weight: 400; }
+    .about-copy { max-width: 700px; }
+    .about-copy p { margin-bottom: 21px; color: var(--muted); font-size: 14px; line-height: 2; }
+    .about-copy .lead { color: #d7d0c8; font-family: var(--serif); font-size: 23px; line-height: 1.6; }
+    .identity-line { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+    .identity-chip { padding: 9px 13px; border: 1px solid var(--line); color: #aaa19a; font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; }
+    .location { margin-top: 35px; padding-top: 19px; border-top: 1px solid var(--line); color: var(--dim); font-size: 9px; letter-spacing: 2px; text-transform: uppercase; }
 
-    .stories-main {
-      border-left: 1px solid #302e2b;
-      padding-left: 50px;
-      max-width: 680px;
-    }
+    /* Devil-level statement */
+    .statement { padding: 77px 0; background: linear-gradient(110deg, #171112, #100f10 62%, #151011); border-top: 1px solid #352523; border-bottom: 1px solid #352523; }
+    .statement-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+    .statement small { display: block; margin-bottom: 12px; color: var(--accent-soft); font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; }
+    .statement h2 { font-family: var(--serif); font-size: clamp(31px, 5vw, 62px); font-weight: 400; line-height: 1.12; }
+    .statement h2 em { color: var(--accent-soft); }
+    .statement p { max-width: 250px; color: #8b817d; font-size: 11px; line-height: 1.9; }
 
-    .stories-main h3 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: 400;
-      font-size: clamp(27px, 3vw, 40px);
-      line-height: 1.2;
-      color: #ddd7cf;
-      margin-bottom: 25px;
-    }
-
-    .stories-main p {
-      color: #817c75;
-      font-size: 15px;
-      line-height: 1.95;
-    }
-
-    .genre-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 30px;
-    }
-
-    .genre {
-      border: 1px solid #302e2b;
-      padding: 9px 13px;
-      color: #77716a;
-      font-size: 9px;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-
-    /* =========================
-       CONTACT
-    ========================= */
-
-    .contact {
-      padding: 120px 0 135px;
-      background: #10100f;
-      border-top: 1px solid #242321;
-    }
-
-    .contact-grid {
+    /* Books */
+    .books { padding: 125px 0; background: var(--panel); border-bottom: 1px solid var(--line); }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin-bottom: 55px; }
+    .section-head h2 { font-family: var(--serif); font-size: clamp(48px, 6vw, 78px); font-weight: 400; letter-spacing: -3px; line-height: .98; }
+    .section-note { max-width: 310px; color: var(--dim); font-size: 12px; line-height: 1.9; }
+    .book-list { border-top: 1px solid #393231; }
+    .book {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 90px;
-      align-items: end;
-    }
-
-    .contact-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(48px, 7vw, 88px);
-      line-height: .95;
-      font-weight: 400;
-      letter-spacing: -4px;
-    }
-
-    .contact-copy {
-      color: #77716a;
-      max-width: 420px;
-      font-size: 14px;
-      line-height: 1.8;
-      margin-top: 28px;
-    }
-
-    .contact-links {
-      border-top: 1px solid #302e2b;
-    }
-
-    .contact-link {
-      display: flex;
-      justify-content: space-between;
+      grid-template-columns: 62px minmax(0, 1fr) auto;
       align-items: center;
-      gap: 20px;
-      min-height: 74px;
-      border-bottom: 1px solid #302e2b;
-      color: #b0aaa2;
-      font-size: 12px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      transition: padding .2s ease, color .2s ease;
+      gap: 25px;
+      min-height: 112px;
+      border-bottom: 1px solid #393231;
+      transition: padding .25s ease, background .25s ease;
+    }
+    .book:hover { padding-left: 12px; padding-right: 12px; background: rgba(255,255,255,.018); }
+    .book-number { color: #625854; font-family: var(--serif); font-size: 17px; font-style: italic; }
+    .book h3 { color: #e8e1d9; font-family: var(--serif); font-size: clamp(22px, 2.8vw, 31px); font-weight: 400; line-height: 1.25; }
+    .book-meta { margin-top: 7px; color: #817872; font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; }
+    .book-link, .book-status { color: var(--accent-soft); font-size: 9px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; white-space: nowrap; }
+    .book-link:hover { color: white; }
+    .book-status { color: #625b56; }
+    .books-footnote { margin-top: 22px; color: #625c57; font-size: 10px; }
+
+    /* Stories */
+    .stories { padding: 125px 0; }
+    .stories-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 100px; }
+    .stories-heading h2 span { color: var(--accent-soft); font-style: italic; }
+    .stories-main { max-width: 690px; padding: 6px 0 0 44px; border-left: 1px solid #443432; }
+    .stories-main h3 { margin-bottom: 23px; color: #ddd5cd; font-family: var(--serif); font-size: clamp(27px, 3.2vw, 41px); font-weight: 400; line-height: 1.3; }
+    .stories-main p { color: var(--muted); font-size: 14px; line-height: 2; }
+    .genre-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 29px; }
+    .genre { padding: 9px 12px; border: 1px solid #38302f; color: #958a83; font-size: 9px; letter-spacing: 1.4px; text-transform: uppercase; }
+
+    /* Contact/footer */
+    .contact { padding: 115px 0 125px; background: #111011; border-top: 1px solid var(--line); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; align-items: end; }
+    .contact h2 { font-family: var(--serif); font-size: clamp(55px, 7vw, 90px); font-weight: 400; letter-spacing: -4px; line-height: .95; }
+    .contact-copy { max-width: 390px; margin-top: 25px; color: var(--dim); font-size: 13px; line-height: 1.9; }
+    .contact-links { border-top: 1px solid #393231; }
+    .contact-link { display: flex; align-items: center; justify-content: space-between; min-height: 68px; border-bottom: 1px solid #393231; color: #c3bbb3; font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; transition: padding .2s ease, color .2s ease; }
+    .contact-link:hover { padding-left: 10px; color: var(--accent-soft); }
+    .contact-link span:last-child { color: var(--accent-soft); font-size: 16px; }
+    footer { border-top: 1px solid var(--line); }
+    .footer-inner { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-name { color: #a79d95; font-size: 9px; letter-spacing: 1.8px; text-transform: uppercase; }
+    .footer-copy { color: #625b56; font-size: 9px; letter-spacing: 1px; }
+
+    /* Motion */
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-copy, .portrait-wrap { animation: rise .8s ease both; }
+      .portrait-wrap { animation-delay: .12s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
     }
 
-    .contact-link:hover {
-      padding-left: 10px;
-      color: #eee9e2;
-    }
-
-    .contact-link span:last-child {
-      color: #55514c;
-      font-size: 15px;
-    }
-
-
-    /* =========================
-       FOOTER
-    ========================= */
-
-    footer {
-      border-top: 1px solid #242321;
-    }
-
-    .footer-inner {
-      min-height: 85px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .footer-name {
-      color: #aaa49c;
-      font-size: 11px;
-      letter-spacing: 1.7px;
-      text-transform: uppercase;
-    }
-
-    .footer-copy {
-      color: #514d48;
-      font-size: 10px;
-      letter-spacing: 1px;
-    }
-
-
-    /* =========================
-       TABLET
-    ========================= */
-
+    /* Responsive */
     @media (max-width: 850px) {
-
-      .container {
-        width: min(100% - 36px, 680px);
-      }
-
-      .hero {
-        grid-template-columns: 1fr;
-        gap: 60px;
-        min-height: auto;
-        padding: 75px 0 90px;
-      }
-
-      .hero-photo {
-        justify-content: flex-start;
-      }
-
-      .hero-photo-frame {
-        width: min(480px, 100%);
-      }
-
-      .about-grid,
-      .stories-grid {
-        grid-template-columns: 1fr;
-        gap: 45px;
-      }
-
-      .about-label {
-        position: static;
-      }
-
-      .stories-main {
-        border-left: 0;
-        border-top: 1px solid #302e2b;
-        padding-left: 0;
-        padding-top: 40px;
-      }
-
-      .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 55px;
-      }
-
-      .books-heading {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .book {
-        grid-template-columns: 55px 1fr;
-        gap: 18px;
-        padding: 24px 0;
-      }
-
-      .book-link,
-      .unavailable {
-        grid-column: 2;
-      }
-
+      .container { width: min(100% - 42px, 700px); }
+      .hero { min-height: auto; grid-template-columns: 1fr; gap: 65px; padding-top: 75px; padding-bottom: 90px; }
+      .portrait-wrap { justify-self: start; width: min(430px, calc(100% - 20px)); }
+      .about-grid, .stories-grid { grid-template-columns: 1fr; gap: 45px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 55px; }
+      .stories-main { padding-left: 0; padding-top: 35px; border-left: 0; border-top: 1px solid #443432; }
+      .statement-inner { align-items: flex-start; flex-direction: column; }
+      .statement p { max-width: 470px; }
     }
-
-
-    /* =========================
-       MOBILE
-    ========================= */
-
     @media (max-width: 560px) {
-
-      .container {
-        width: calc(100% - 30px);
-      }
-
-      header {
-        position: static;
-      }
-
-      .nav {
-        min-height: 68px;
-        align-items: flex-start;
-        padding: 18px 0;
-        flex-direction: column;
-        gap: 15px;
-      }
-
-      .nav-links {
-        width: 100%;
-        justify-content: space-between;
-        gap: 8px;
-      }
-
-      .nav-links a {
-        font-size: 9px;
-        letter-spacing: .9px;
-      }
-
-      .hero {
-        padding: 58px 0 75px;
-        gap: 45px;
-      }
-
-      .hero h1 {
-        font-size: clamp(57px, 18vw, 90px);
-        letter-spacing: -4px;
-      }
-
-      .hero-subtitle {
-        margin-top: 27px;
-        font-size: 21px;
-      }
-
-      .hero-intro {
-        font-size: 13px;
-        line-height: 1.8;
-      }
-
-      .hero-actions {
-        flex-direction: column;
-      }
-
-      .button {
-        width: 100%;
-      }
-
-      .hero-photo-frame {
-        padding: 7px;
-      }
-
-      .photo-caption {
-        font-size: 8px;
-      }
-
-      .about,
-      .books,
-      .stories,
-      .contact {
-        padding: 80px 0;
-      }
-
-      .about-title,
-      .stories-title {
-        font-size: 45px;
-      }
-
-      .about-copy p:first-child {
-        font-size: 21px;
-      }
-
-      .about-copy p {
-        font-size: 14px;
-      }
-
-      .books-title {
-        font-size: 52px;
-      }
-
-      .book {
-        grid-template-columns: 42px 1fr;
-        gap: 13px;
-        min-height: 0;
-      }
-
-      .book-number {
-        font-size: 9px;
-      }
-
-      .book-title {
-        font-size: 23px;
-      }
-
-      .book-meta {
-        font-size: 8px;
-      }
-
-      .book-link,
-      .unavailable {
-        font-size: 9px;
-      }
-
-      .stories-main h3 {
-        font-size: 29px;
-      }
-
-      .stories-main p {
-        font-size: 14px;
-      }
-
-      .contact-title {
-        font-size: 58px;
-        letter-spacing: -3px;
-      }
-
-      .contact-link {
-        font-size: 10px;
-      }
-
-      .footer-inner {
-        min-height: 100px;
-        align-items: flex-start;
-        justify-content: center;
-        flex-direction: column;
-        padding: 25px 0;
-      }
+      html { scroll-padding-top: 130px; }
+      .container { width: calc(100% - 32px); }
+      .nav { min-height: 0; padding: 17px 0 13px; align-items: flex-start; flex-direction: column; gap: 15px; }
+      .nav-links { width: 100%; justify-content: space-between; gap: 8px; }
+      .nav-links a { font-size: 8px; letter-spacing: .8px; }
+      .nav-contact { padding: 0; border: 0; }
+      .hero { padding-top: 57px; gap: 48px; }
+      .hero h1 { font-size: clamp(68px, 19vw, 100px); letter-spacing: -5px; }
+      .pen-name { font-size: 19px; }
+      .hero-subtitle { margin-top: 25px; font-size: 22px; }
+      .hero-intro { font-size: 12px; }
+      .hero-actions { flex-direction: column; }
+      .button { width: 100%; }
+      .portrait-wrap::before { inset: 12px -12px -12px 12px; }
+      .about, .books, .stories { padding: 83px 0; }
+      .about-heading h2, .stories-heading h2 { font-size: 47px; }
+      .about-copy .lead { font-size: 21px; }
+      .about-copy p { font-size: 13px; }
+      .statement { padding: 61px 0; }
+      .statement h2 { font-size: 36px; }
+      .section-head { align-items: flex-start; flex-direction: column; gap: 20px; margin-bottom: 38px; }
+      .section-head h2 { font-size: 57px; }
+      .book { grid-template-columns: 35px minmax(0, 1fr); gap: 12px; padding: 21px 0; }
+      .book h3 { font-size: 22px; }
+      .book-number { font-size: 14px; }
+      .book-link, .book-status { grid-column: 2; justify-self: start; font-size: 8px; }
+      .book-meta { font-size: 8px; }
+      .stories-main h3 { font-size: 29px; }
+      .stories-main p { font-size: 13px; }
+      .contact { padding: 83px 0 90px; }
+      .contact h2 { font-size: 64px; }
+      .footer-inner { min-height: 95px; align-items: flex-start; justify-content: center; flex-direction: column; padding: 20px 0; }
     }
-
   </style>
 </head>
-
-
 <body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Aabir Goon home">
+        <strong>Aabir Goon</strong>
+        <span>Author · Manush</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#books">Books</a>
+        <a href="#stories">Writing</a>
+        <a class="nav-contact" href="#contact">Contact ↗</a>
+      </nav>
+    </div>
+  </header>
 
-  <div class="site">
-
-    <!-- =========================
-         HEADER
-    ========================== -->
-
-    <header>
-      <div class="container nav">
-
-        <a href="#top" class="logo">
-          Aabir Goon
-        </a>
-
-        <nav class="nav-links" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#books">Books</a>
-          <a href="#stories">Stories</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
+  <main id="top">
+    <section class="container hero">
+      <div class="hero-copy">
+        <div class="eyebrow hero-kicker">Author · Fiction Writer</div>
+        <h1>Aabir<br><span>Goon.</span></h1>
+        <div class="pen-name">Also known by the pen name <strong>Manush</strong>.</div>
+        <p class="hero-subtitle">Stories from the psychological, mysterious and unsettling sides of being human.</p>
+        <p class="hero-intro">A Bengali and English fiction writer drawn to psychological horror, mystery, thriller and unconventional storytelling — where an ordinary-looking detail may carry an extraordinary consequence.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#books">Explore the books ↗</a>
+          <a class="button" href="#about">Meet the author</a>
+        </div>
+        <div class="hero-quote">“Some stories don't end when the page does.”<strong>A thought behind the fiction</strong></div>
       </div>
-    </header>
-
-
-    <main id="top">
-
-      <!-- =========================
-           HERO
-      ========================== -->
-
-      <section class="container hero">
-
-        <div class="hero-copy">
-
-          <div class="eyebrow">
-            Author · Fiction Writer
-          </div>
-
-          <h1>
-            Aabir<br>
-            Goon.
-          </h1>
-
-          <p class="hero-subtitle">
-            Stories from the psychological,
-            mysterious and unsettling sides
-            of being human.
-          </p>
-
-          <p class="hero-intro">
-            A Bengali and English fiction writer exploring
-            psychological fiction, horror, mystery, fantasy
-            and thriller stories.
-          </p>
-
-          <div class="hero-actions">
-
-            <a href="#books" class="button primary">
-              Explore the books
-            </a>
-
-            <a href="#about" class="button">
-              About the author
-            </a>
-
-          </div>
-
+      <div class="portrait-wrap">
+        <div class="portrait-frame">
+          <img src="aabir-goon.jpg" alt="Portrait of author Aabir Goon" width="1200" height="1500" fetchpriority="high">
+          <div class="portrait-caption"><span>Aabir Goon</span><span>Writer · Manush</span></div>
         </div>
-
-
-        <!-- ONE SINGLE IMAGE -->
-        <div class="hero-photo">
-
-          <div class="hero-photo-frame">
-
-            <img
-              src="aabir-goon.jpg"
-              alt="Aabir Goon — Bengali and English fiction writer"
-              width="1200"
-              height="1500"
-              fetchpriority="high"
-            >
-
-            <div class="photo-caption">
-              <span>Aabir Goon</span>
-              <span>Author · Writer</span>
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      <div class="rule"></div>
-
-
-      <!-- =========================
-           ABOUT
-      ========================== -->
-
-      <section id="about" class="about">
-
-        <div class="container about-grid">
-
-          <div class="about-label">
-
-            <div class="section-number">
-              01 · About
-            </div>
-
-            <h2 class="about-title">
-              Fiction,<br>
-              curiosity<br>
-              & the human mind.
-            </h2>
-
-          </div>
-
-
-          <div class="about-copy">
-
-            <p>
-              Aabir Goon is a Bengali and English fiction writer
-              based in Alipurduar, West Bengal, India.
-            </p>
-
-            <p>
-              His writing moves across psychological fiction,
-              horror, mystery, fantasy and thriller, often
-              focusing on unusual situations, uncertainty
-              and the stranger sides of human experience.
-            </p>
-
-            <p>
-              His books have been independently published
-              through Amazon KDP, including
-              <em>Zero Balance</em>,
-              <em>There Should Be Peace</em>,
-              <em>Adulting is a Scam : and how to win it anyway</em>,
-              <em>Oros</em>,
-              <em>Scriptophobia</em> and
-              <em>A silent junction</em>.
-            </p>
-
-            <p>
-              Writing is less about staying inside one genre
-              and more about following an idea wherever it leads.
-            </p>
-
-            <div class="location-line">
-              Alipurduar · West Bengal · India
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      <!-- =========================
-           BOOKS
-      ========================== -->
-
-      <section id="books" class="books">
-
-        <div class="container">
-
-          <div class="books-heading">
-
-            <div>
-              <div class="section-number">
-                02 · Books
-              </div>
-
-              <h2 class="books-title">
-                Selected<br>
-                works.
-              </h2>
-            </div>
-
-            <p class="books-note">
-              Independently published fiction and books
-              by Aabir Goon, available through Amazon KDP.
-            </p>
-
-          </div>
-
-
-          <div class="book-list">
-
-
-            <!-- BOOK 01 -->
-
-            <article class="book">
-
-              <div class="book-number">
-                01
-              </div>
-
-              <div>
-                <h3 class="book-title">
-                  Zero Balance
-                </h3>
-
-                <div class="book-meta">
-                  English · 2026 · Amazon KDP
-                </div>
-              </div>
-
-              <a
-                class="book-link"
-                href="https://amzn.in/d/05g9okOJ"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon →
-              </a>
-
-            </article>
-
-
-            <!-- BOOK 02 -->
-
-            <article class="book">
-
-              <div class="book-number">
-                02
-              </div>
-
-              <div>
-                <h3 class="book-title">
-                  There Should Be Peace
-                </h3>
-
-                <div class="book-meta">
-                  English · 2026 · Amazon KDP
-                </div>
-              </div>
-
-              <a
-                class="book-link"
-                href="https://amzn.in/d/0fePBHmR"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon →
-              </a>
-
-            </article>
-
-
-            <!-- BOOK 03 -->
-
-            <article class="book">
-
-              <div class="book-number">
-                03
-              </div>
-
-              <div>
-                <h3 class="book-title">
-                  Adulting is a Scam :
-                  and how to win it anyway
-                </h3>
-
-                <div class="book-meta">
-                  English · 2026 · Amazon KDP
-                </div>
-              </div>
-
-              <a
-                class="book-link"
-                href="https://amzn.in/d/047CKD7m"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon →
-              </a>
-
-            </article>
-
-
-            <!-- BOOK 04 -->
-
-            <article class="book">
-
-              <div class="book-number">
-                04
-              </div>
-
-              <div>
-                <h3 class="book-title">
-                  Oros
-                </h3>
-
-                <div class="book-meta">
-                  English · 2026 · Amazon KDP
-                </div>
-              </div>
-
-              <a
-                class="book-link"
-                href="https://amzn.in/d/0aucmFAfO"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon →
-              </a>
-
-            </article>
-
-
-            <!-- BOOK 05 -->
-
-            <article class="book">
-
-              <div class="book-number">
-                05
-              </div>
-
-              <div>
-                <h3 class="book-title">
-                  Scriptophobia
-                </h3>
-
-                <div class="book-meta">
-                  English · 2026 · Amazon KDP
-                </div>
-              </div>
-
-              <a
-                class="book-link"
-                href="https://amzn.in/d/01KPVAou"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon →
-              </a>
-
-            </article>
-
-
-            <!-- BOOK 06 -->
-
-            <article class="book">
-
-              <div class="book-number">
-                06
-              </div>
-
-              <div>
-                <h3 class="book-title">
-                  A silent junction
-                </h3>
-
-                <div class="book-meta">
-                  English · 2026 · Amazon KDP
-                </div>
-              </div>
-
-              <span class="unavailable">
-                Currently unavailable
-              </span>
-
-            </article>
-
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      <!-- =========================
-           STORIES
-      ========================== -->
-
-      <section id="stories" class="stories">
-
-        <div class="container stories-grid">
-
-          <div>
-
-            <div class="section-number">
-              03 · Stories
-            </div>
-
-            <h2 class="stories-title">
-              Stories that<br>
-              stay after<br>
-              the page ends.
-            </h2>
-
-          </div>
-
-
-          <div class="stories-main">
-
-            <h3>
-              Fiction built around
-              uncertainty, atmosphere
-              and human behaviour.
-            </h3>
-
-            <p>
-              From psychological unease and mystery to horror,
-              fantasy and thriller, Aabir Goon's stories explore
-              strange circumstances, unanswered questions and
-              the less obvious corners of human experience.
-            </p>
-
-            <div class="genre-list">
-
-              <span class="genre">
-                Psychological
-              </span>
-
-              <span class="genre">
-                Horror
-              </span>
-
-              <span class="genre">
-                Mystery
-              </span>
-
-              <span class="genre">
-                Fantasy
-              </span>
-
-              <span class="genre">
-                Thriller
-              </span>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      <!-- =========================
-           CONTACT
-      ========================== -->
-
-      <section id="contact" class="contact">
-
-        <div class="container contact-grid">
-
-          <div>
-
-            <div class="section-number">
-              04 · Contact
-            </div>
-
-            <h2 class="contact-title">
-              Let's<br>
-              talk.
-            </h2>
-
-            <p class="contact-copy">
-              For enquiries, conversations, collaborations
-              or simply to say hello.
-            </p>
-
-          </div>
-
-
-          <div class="contact-links">
-
-            <a
-              class="contact-link"
-              href="mailto:techaabir@gmail.com"
-            >
-              <span>Email</span>
-              <span>↗</span>
-            </a>
-
-
-            <a
-              class="contact-link"
-              href="https://www.instagram.com/aabir.goon/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Instagram</span>
-              <span>↗</span>
-            </a>
-
-
-            <a
-              class="contact-link"
-              href="https://www.facebook.com/share/1GK5wFMWMz/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Facebook</span>
-              <span>↗</span>
-            </a>
-
-          </div>
-
-        </div>
-
-      </section>
-
-    </main>
-
-
-    <!-- =========================
-         FOOTER
-    ========================== -->
-
-    <footer>
-
-      <div class="container footer-inner">
-
-        <div class="footer-name">
-          Aabir Goon · Author & Fiction Writer
-        </div>
-
-        <div class="footer-copy">
-          © 2026 Aabir Goon
-        </div>
-
       </div>
+    </section>
 
-    </footer>
+    <div class="divider"></div>
 
-  </div>
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="about-heading">
+          <div class="section-kicker">01 / About the author</div>
+          <h2>Fiction, curiosity & <em>the human mind.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead">Aabir Goon — also known by the pen name Manush — is a Bengali and English fiction writer from Alipurduar, West Bengal, India.</p>
+          <p>His creative work moves across psychological horror, mystery, thriller, fantasy and other forms of fiction. He is drawn to unsettling ideas, unusual narrative choices, dark imagery and the complicated ways people think, remember and interpret the world around them.</p>
+          <p>Rather than remaining inside one genre or a single style, he follows ideas into the forms they demand. His books include independently published works across fiction and other subjects, with stories that invite readers to question what they have understood.</p>
+          <p>Manush is the pen name behind a creative identity that values imagination, experimentation and stories that leave an impression beyond their final page.</p>
+          <div class="identity-line">
+            <span class="identity-chip">Aabir Goon · Public name</span>
+            <span class="identity-chip">Manush · Pen name</span>
+            <span class="identity-chip">Bengali & English</span>
+          </div>
+          <div class="location">Alipurduar · West Bengal · India</div>
+        </div>
+      </div>
+    </section>
 
+    <section class="statement" aria-label="Author's satirical creative motto">
+      <div class="container statement-inner">
+        <div>
+          <small>A little literary satire</small>
+          <h2>Not God-Level.<br><em>Just Devil-Level.</em></h2>
+        </div>
+        <p>A tongue-in-cheek line for an imagination that enjoys the darker, stranger and less predictable corners of fiction. Not a title. Not a claim. Just a little mischief.</p>
+      </div>
+    </section>
+
+    <section id="books" class="books">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">02 / Bibliography</div>
+            <h2>Selected<br>works.</h2>
+          </div>
+          <p class="section-note">Books by Aabir Goon, including independently published works and psychological fiction. Select a title's link to visit its listing.</p>
+        </div>
+
+        <div class="book-list">
+          <article class="book">
+            <div class="book-number">01</div>
+            <div><h3>Zero Balance</h3><div class="book-meta">English · 2026 · Amazon KDP</div></div>
+            <a class="book-link" href="https://amzn.in/d/05g9okOJ" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a>
+          </article>
+          <article class="book">
+            <div class="book-number">02</div>
+            <div><h3>There Should Be Peace</h3><div class="book-meta">English · 2026 · Amazon KDP</div></div>
+            <a class="book-link" href="https://amzn.in/d/0fePBHmR" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a>
+          </article>
+          <article class="book">
+            <div class="book-number">03</div>
+            <div><h3>Adulting is a Scam: and how to win it anyway</h3><div class="book-meta">English · 2026 · Amazon KDP</div></div>
+            <a class="book-link" href="https://amzn.in/d/047CKD7m" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a>
+          </article>
+          <article class="book">
+            <div class="book-number">04</div>
+            <div><h3>Oros</h3><div class="book-meta">English · 2026 · Amazon KDP</div></div>
+            <a class="book-link" href="https://amzn.in/d/0aucmFAfO" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a>
+          </article>
+          <article class="book">
+            <div class="book-number">05</div>
+            <div><h3>Scriptophobia</h3><div class="book-meta">English · 2026 · Amazon KDP</div></div>
+            <a class="book-link" href="https://amzn.in/d/01KPVAou" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a>
+          </article>
+          <article class="book">
+            <div class="book-number">06</div>
+            <div><h3>A silent junction</h3><div class="book-meta">English · 2026</div></div>
+            <span class="book-status">Currently unavailable</span>
+          </article>
+          <article class="book">
+            <div class="book-number">07</div>
+            <div><h3>The Summer We Never Left</h3><div class="book-meta">English · 2026 · Psychological Horror</div></div>
+            <a class="book-link" href="https://amzn.in/d/05G0LYqb" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a>
+          </article>
+          <article class="book">
+            <div class="book-number">08</div>
+            <div><h3>Ring Around the Rosie</h3><div class="book-meta">English · 2026 · Psychological Horror</div></div>
+            <a class="book-link" href="https://play.google.com/store/books/details/Aabir_Goon_Ring_around_the_rosie?id=d0E-EgAAQBAJ" target="_blank" rel="noopener noreferrer">View on Google Play ↗</a>
+          </article>
+        </div>
+        <p class="books-footnote">Publication and availability details are shown as supplied by the author.</p>
+      </div>
+    </section>
+
+    <section id="stories" class="stories">
+      <div class="container stories-grid">
+        <div class="stories-heading">
+          <div class="section-kicker">03 / The writing</div>
+          <h2>Stories that stay <span>after the page ends.</span></h2>
+        </div>
+        <div class="stories-main">
+          <h3>Fiction shaped by uncertainty, atmosphere and the unexpected.</h3>
+          <p>From psychological unease and mystery to horror, fantasy and thriller, Aabir Goon's writing explores strange circumstances, shifting perspectives and unanswered questions. The aim is not simply to surprise, but to make readers reconsider the story they thought they were reading.</p>
+          <div class="genre-list">
+            <span class="genre">Psychological Fiction</span>
+            <span class="genre">Horror</span>
+            <span class="genre">Mystery</span>
+            <span class="genre">Fantasy</span>
+            <span class="genre">Thriller</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-kicker">04 / Contact</div>
+          <h2>Let's<br>talk.</h2>
+          <p class="contact-copy">For enquiries, conversations, collaborations or simply to say hello.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:techaabir@gmail.com"><span>Email</span><span>↗</span></a>
+          <a class="contact-link" href="https://www.instagram.com/aabir.goon/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><span>↗</span></a>
+          <a class="contact-link" href="https://www.facebook.com/share/1GK5wFMWMz/" target="_blank" rel="noopener noreferrer"><span>Facebook</span><span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-name">Aabir Goon · Author & Fiction Writer · Manush</div>
+      <div class="footer-copy">© 2026 Aabir Goon. All rights reserved.</div>
+    </div>
+  </footer>
 </body>
 </html>
